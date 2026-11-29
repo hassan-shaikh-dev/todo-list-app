@@ -17,4 +17,5 @@ HTML5, CSS3, JavaScript (no libraries)
 Open `index.html` in any browser. No installation needed.
 
 ## What I learned
-(Write 2 or 3 sentences in your own words, for example how `localStorage` works or how the filters change what is shown.)
+I learned how to create a basic web app using HTML, CSS, and JavaScript. I also learned how to use `localStorage` to save tasks in the browser, so they are still there even after refreshing the page. I understood how the task list updates whenever I add or remove something, and how filters help me see specific tasks. In the future, I would like to add more features like editing tasks and setting due dates.
+
